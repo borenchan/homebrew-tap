@@ -29,7 +29,7 @@ class Sdkm < Formula
   # 匹配不到点前缀目录会误报 "Empty archive"；这里手动解包跳过该检查
   def stage(*_args, **_opts, &_block)
     self.buildpath = Pathname.pwd
-    system "tar", "xzf", cached_location.to_s
+    system "tar", "xzf", active_spec.downloader.cached_location.to_s
     _block.call
   ensure
     self.buildpath = nil
