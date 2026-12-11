@@ -27,10 +27,10 @@ class Sdkm < Formula
 
   # 压缩包只含隐藏目录 .sdkm/，brew 默认 stage 用 Dir["*"] 判空 archive
   # 匹配不到点前缀目录会误报 "Empty archive"；这里手动解包跳过该检查
-  def stage
+  def stage(*_args, **_opts, &_block)
     self.buildpath = Pathname.pwd
     system "tar", "xzf", cached_location.to_s
-    yield
+    _block.call
   ensure
     self.buildpath = nil
   end
