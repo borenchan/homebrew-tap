@@ -48,8 +48,8 @@ class Sdkm < Formula
     chmod 0755, bin/"sdkm"
   end
 
-  def post_install
-    (var/"sdkm").mkpath
+  post_install_steps do
+    mkdir_p "sdkm", base: :var
   end
 
   def caveats
