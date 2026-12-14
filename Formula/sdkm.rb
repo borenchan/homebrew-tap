@@ -1,27 +1,27 @@
 class Sdkm < Formula
   desc "Cross-platform SDK version manager (Java, Node.js, Python, Maven, Go...)"
   homepage "https://github.com/borenchan/sdkmate"
-  version "0.6.6"
+  version "0.6.7"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/borenchan/sdkmate/releases/download/v0.6.6/sdkm-macos-aarch64.tar.gz"
-      sha256 "251b73be99e81835f340a9636a247c134af22cc099c8648d987c3e2037ff9bcd"
+      url "https://github.com/borenchan/sdkmate/releases/download/v0.6.7/sdkm-macos-aarch64.tar.gz"
+      sha256 "86be6257c1d3b70249d4b2331d7326e4bf229f752e6927388de6049ee9cde7e4"
     else
-      url "https://github.com/borenchan/sdkmate/releases/download/v0.6.6/sdkm-macos-x86_64.tar.gz"
-      sha256 "1f918f40c13f86f72bb1a533206dae0c461bfade36a7988b13b2e95291c7dc55"
+      url "https://github.com/borenchan/sdkmate/releases/download/v0.6.7/sdkm-macos-x86_64.tar.gz"
+      sha256 "eb716e35f47c8f3f0851d4717f7b88a5a18849c5aac9b0ceec93a2a80111212c"
     end
   end
 
   on_linux do
     # musl 全静态产物：不依赖宿主 glibc 版本
     if Hardware::CPU.arm?
-      url "https://github.com/borenchan/sdkmate/releases/download/v0.6.6/sdkm-linux-aarch64-musl.tar.gz"
-      sha256 "9b04aebda08d8c95fb452e0ffb2ccc9f026cad3745a4212576cbac1a8de79d65"
+      url "https://github.com/borenchan/sdkmate/releases/download/v0.6.7/sdkm-linux-aarch64-musl.tar.gz"
+      sha256 "620a8938d9dfb527bbd324a3a4a567b22ec2b60c10461e9ecef4d9eac20315d1"
     else
-      url "https://github.com/borenchan/sdkmate/releases/download/v0.6.6/sdkm-linux-x86_64-musl.tar.gz"
-      sha256 "718ae86b9b0379030b0769b3ac9e9829e367a5b9ef51fb5528b4215eed77100e"
+      url "https://github.com/borenchan/sdkmate/releases/download/v0.6.7/sdkm-linux-x86_64-musl.tar.gz"
+      sha256 "5a4c25f3336c2aef54fea63a3713bbabfb43ed00e57e400d6eea8f31dd48e61e"
     end
   end
 
